@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Zolt - Fast Gen-Z Grocery eCommerce">
+    <title>Zolt | Categories</title>
+
+    <!-- Google Fonts: Outfit -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&display=swap"
+        rel="stylesheet">
+
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="bg-dark text-light">
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top glass-nav">
+        <div class="container">
+            <a class="navbar-brand fw-bold fs-3 text-lime" href="index.html">ZOLT<i
+                    class="bi bi-lightning-fill"></i></a>
+
+            <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarContent" aria-controls="navbarContent" aria-expanded="false"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarContent">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle fw-semibold" href="#" role="button" data-bs-toggle="dropdown"
+                            aria-expanded="false">
+                            Categories
+                        </a>
+                        <ul class="dropdown-menu dropdown-menu-dark mega-menu fade-down">
+                            <li><a class="dropdown-item" href="category.html?cat=snacks">Snacks & Munchies</a></li>
+                            <li><a class="dropdown-item" href="category.html?cat=energy">Energy & Drinks</a></li>
+                            <li><a class="dropdown-item" href="category.html?cat=fresh">Fresh Produce</a></li>
+                            <li><a class="dropdown-item" href="category.html?cat=dairy">Dairy & Eggs</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link fw-semibold" href="index.html#promos">Deals <span
+                                class="badge bg-purple ms-1">HOT</span></a>
+                    </li>
+                </ul>
+
+                <form class="d-flex mx-auto search-form w-100" style="max-width: 400px;" role="search">
+                    <div class="input-group">
+                        <span
+                            class="input-group-text bg-transparent border-end-0 border-light border-opacity-25 text-light rounded-start-pill py-2 ps-3">
+                            <i class="bi bi-search"></i>
+                        </span>
+                        <input
+                            class="form-control bg-transparent border-start-0 border-light border-opacity-25 text-light shadow-none rounded-end-pill py-2"
+                            type="search" placeholder="Search for chips, milk..." aria-label="Search">
+                    </div>
+                </form>
+
+                <div class="d-flex align-items-center ms-lg-4 mt-3 mt-lg-0">
+                    <button class="btn btn-outline-light rounded-circle me-3 icon-btn">
+                        <i class="bi bi-heart"></i>
+                    </button>
+                    <button
+                        class="btn btn-lime position-relative d-flex align-items-center px-4 rounded-pill fw-bold cart-trigger"
+                        type="button" data-bs-toggle="offcanvas" data-bs-target="#cartOffcanvas">
+                        <i class="bi bi-bag-fill me-2"></i> Cart
+                        <span
+                            class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-purple cart-badge">
+                            0
+                            <span class="visually-hidden">items in cart</span>
+                        </span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Category Header -->
+    <header class="container-fluid py-5 bg-black border-bottom border-secondary border-opacity-25">
+        <div class="container text-center text-md-start">
+            <h1 class="display-4 fw-black text-white mb-2" id="categoryTitle">All Categories</h1>
+            <p class="lead text-light text-opacity-75 mb-0" id="categoryDesc">Explore our wide range of products.</p>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <div class="container py-5">
+        <div class="row g-4">
+            <!-- Sidebar / Filters -->
+            <aside class="col-12 col-lg-3">
+                <div class="card bg-dark border-secondary border-opacity-25 sticky-top" style="top: 100px; z-index: 1;">
+                    <div class="card-body p-4">
+                        <h5 class="fw-bold text-white mb-4 d-flex justify-content-between align-items-center">
+                            Filters
+                            <button class="btn btn-sm text-lime p-0" id="clearFilters">Clear</button>
+                        </h5>
+
+                        <!-- Filter Group: Categories -->
+                        <div class="mb-4">
+                            <h6 class="text-light text-opacity-75 fw-semibold mb-3">Categories</h6>
+                            <div class="d-flex flex-column gap-2">
+                                <div class="form-check custom-checkbox">
+                                    <input class="form-check-input filter-checkbox" type="checkbox" value="snacks"
+                                        id="cat-snacks">
+                                    <label class="form-check-label text-white" for="cat-snacks">Snacks &
+                                        Munchies</label>
+                                </div>
+                                <div class="form-check custom-checkbox">
+                                    <input class="form-check-input filter-checkbox" type="checkbox" value="energy"
+                                        id="cat-energy">
+                                    <label class="form-check-label text-white" for="cat-energy">Energy & Drinks</label>
+                                </div>
+                                <div class="form-check custom-checkbox">
+                                    <input class="form-check-input filter-checkbox" type="checkbox" value="fresh"
+                                        id="cat-fresh">
+                                    <label class="form-check-label text-white" for="cat-fresh">Fresh Produce</label>
+                                </div>
+                                <div class="form-check custom-checkbox">
+                                    <input class="form-check-input filter-checkbox" type="checkbox" value="dairy"
+                                        id="cat-dairy">
+                                    <label class="form-check-label text-white" for="cat-dairy">Dairy & Eggs</label>
+                                </div>
+                                <div class="form-check custom-checkbox">
+                                    <input class="form-check-input filter-checkbox" type="checkbox" value="bakery"
+                                        id="cat-bakery">
+                                    <label class="form-check-label text-white" for="cat-bakery">Bakery</label>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Filter Group: Price -->
+                        <div class="mb-4">
+                            <h6 class="text-light text-opacity-75 fw-semibold mb-3">Max Price: $<span
+                                    id="priceValue">10</span></h6>
+                            <input type="range" class="form-range" min="0" max="20" step="1" id="priceRange" value="10">
+                        </div>
+                    </div>
+                </div>
+            </aside>
+
+            <!-- Product Grid Area -->
+            <main class="col-12 col-lg-9">
+                <!-- Sorting & Results count -->
+                <div class="d-flex flex-wrap justify-content-between align-items-center mb-4 gap-3">
+                    <p class="text-light text-opacity-75 mb-0 fw-semibold">Showing <span id="resultCount"
+                            class="text-white">0</span> results</p>
+                    <div class="d-flex align-items-center gap-2">
+                        <span class="text-light text-opacity-75 small">Sort by:</span>
+                        <select
+                            class="form-select bg-dark text-white border-secondary border-opacity-25 w-auto shadow-none"
+                            id="sortSelect">
+                            <option value="featured">Featured</option>
+                            <option value="price-low">Price: Low to High</option>
+                            <option value="price-high">Price: High to Low</option>
+                        </select>
+                    </div>
+                </div>
+
+                <!-- Product Grid -->
+                <div class="row g-4" id="categoryProductGrid">
+                    <!-- Products dynamically injected here via app.js -->
+                    <div class="col-12 text-center py-5" id="noResultsMsg" style="display: none;">
+                        <i class="bi bi-emoji-frown fs-1 text-secondary mb-3 d-block"></i>
+                        <h4 class="text-white">No products found</h4>
+                        <p class="text-light text-opacity-50">Try adjusting your filters.</p>
+                    </div>
+                </div>
+            </main>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-black py-5 mt-5 border-top border-secondary border-opacity-25">
+        <div class="container text-center text-light text-opacity-50 small">
+            &copy; 2026 Zolt eCommerce. Designed for the Bold.
+        </div>
+    </footer>
+
+    <!-- Cart Offcanvas (Same as index.html) -->
+    <div class="offcanvas offcanvas-end bg-dark border-start border-secondary border-opacity-25" tabindex="-1"
+        id="cartOffcanvas" aria-labelledby="cartOffcanvasLabel">
+        <!-- Exact same cart HTML as index.html for consistency -->
+        <div class="offcanvas-header border-bottom border-light border-opacity-10">
+            <h5 class="offcanvas-title text-white fw-bold" id="cartOffcanvasLabel">
+                <i class="bi bi-bag-check-fill text-lime me-2"></i> Your Cart (<span id="cartCountHeader">0</span>)
+            </h5>
+            <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas"
+                aria-label="Close"></button>
+        </div>
+        <div class="offcanvas-body p-0 d-flex flex-column h-100">
+            <div class="p-3 bg-secondary bg-opacity-10 border-bottom border-light border-opacity-10">
+                <p class="text-light small text-center mb-2 fw-semibold" id="shippingMessage">Add $15.00 more for <span
+                        class="text-lime">Free Shipping!</span></p>
+                <div class="progress" role="progressbar" aria-label="Free shipping progress" aria-valuenow="40"
+                    aria-valuemin="0" aria-valuemax="100" style="height: 6px;">
+                    <div class="progress-bar bg-lime rounded-pill" id="shippingProgress" style="width: 0%"></div>
+                </div>
+            </div>
+            <div class="p-3 flex-grow-1 overflow-auto" id="cartItemsContainer">
+                <div class="text-center text-light text-opacity-50 py-5 mt-5" id="emptyCartMessage">
+                    <i class="bi bi-cart-x fs-1 mb-3 d-block"></i>
+                    <p>Your cart is looking a little empty.</p>
+                    <button class="btn btn-outline-lime rounded-pill mt-2" data-bs-dismiss="offcanvas">Start
+                        Shopping</button>
+                </div>
+            </div>
+            <div class="p-3 bg-black border-top border-light border-opacity-10">
+                <div class="d-flex justify-content-between text-light text-opacity-75 mb-2"><span>Subtotal</span><span
+                        id="cartSubtotal">$0.00</span></div>
+                <div class="d-flex justify-content-between text-light text-opacity-75 mb-3"><span>Delivery</span><span
+                        id="cartDelivery">$0.00</span></div>
+                <div class="d-flex justify-content-between text-white fw-bold fs-5 mb-4"><span>Total</span><span
+                        class="text-lime" id="cartTotal">$0.00</span></div>
+                <button
+                    class="btn btn-lime w-100 rounded-pill py-3 fw-bold fs-5 shadow-lime d-flex justify-content-between align-items-center"
+                    disabled id="checkoutBtn">
+                    <span>Checkout</span><i class="bi bi-arrow-right"></i>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast Notification Container -->
+    <div class="toast-container position-fixed bottom-0 end-0 p-3" style="z-index: 1055;">
+        <div id="cartToast" class="toast align-items-center text-bg-dark border-0 rounded-4 shadow-lg hide" role="alert"
+            aria-live="assertive" aria-atomic="true">
+            <div class="d-flex">
+                <div class="toast-body d-flex align-items-center gap-3 fw-semibold">
+                    <div class="bg-lime p-2 rounded-circle text-dark d-flex align-items-center justify-content-center"
+                        style="width: 32px; height: 32px;"><i class="bi bi-check-lg"></i></div>
+                    <span>Added to cart successfully!</span>
+                </div>
+                <button type="button" class="btn-close btn-close-white me-2 m-auto" data-bs-dismiss="toast"
+                    aria-label="Close"></button>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="app.js"></script>
+</body>
+
+</html>

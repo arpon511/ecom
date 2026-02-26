@@ -1,0 +1,1076 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Zolt - Fast Gen-Z Grocery eCommerce">
+    <title>Zolt | Blink & It's Here</title>
+
+    <!-- Google Fonts: Outfit -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&display=swap"
+        rel="stylesheet">
+
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="bg-dark text-light">
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top glass-nav">
+        <div class="container">
+            <a class="navbar-brand fw-bold fs-3 text-lime" href="#">ZOLT<i class="bi bi-lightning-fill"></i></a>
+
+            <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarContent" aria-controls="navbarContent" aria-expanded="false"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarContent">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle fw-semibold" href="#" role="button" data-bs-toggle="dropdown"
+                            aria-expanded="false">
+                            Categories
+                        </a>
+                        <ul class="dropdown-menu dropdown-menu-dark mega-menu fade-down">
+                            <li><a class="dropdown-item" href="category.html?cat=snacks">Snacks & Munchies</a></li>
+                            <li><a class="dropdown-item" href="category.html?cat=energy">Energy & Drinks</a></li>
+                            <li><a class="dropdown-item" href="category.html?cat=fresh">Fresh Produce</a></li>
+                            <li><a class="dropdown-item" href="category.html?cat=dairy">Dairy & Alternatives</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link fw-semibold" href="#deals">Deals <span
+                                class="badge bg-purple ms-1">HOT</span></a>
+                    </li>
+                </ul>
+
+                <form class="d-flex mx-auto search-form w-100" style="max-width: 400px;" role="search">
+                    <div class="input-group">
+                        <span
+                            class="input-group-text bg-transparent border-end-0 border-light border-opacity-25 text-light rounded-start-pill py-2 ps-3">
+                            <i class="bi bi-search"></i>
+                        </span>
+                        <input
+                            class="form-control bg-transparent border-start-0 border-light border-opacity-25 text-light shadow-none rounded-end-pill py-2"
+                            type="search" placeholder="Search for chips, milk..." aria-label="Search">
+                    </div>
+                </form>
+
+                <div class="d-flex align-items-center gap-2 gap-md-3">
+                    <button class="btn p-0 text-white-50 hover-text-white d-none d-sm-block" aria-label="Search">
+                        <i class="bi bi-search fs-5"></i>
+                    </button>
+                    <div class="position-relative">
+                        <button class="btn p-0 text-white hover-text-lime cart-trigger" type="button"
+                            data-bs-toggle="offcanvas" data-bs-target="#cartOffcanvas" aria-label="Open cart">
+                            <i class="bi bi-bag fs-4"></i>
+                            <span
+                                class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-lime text-dark cart-badge">
+                                0
+                            </span>
+                        </button>
+                    </div>
+                    <button class="btn btn-lime d-none d-md-block px-4 fw-bold">Login</button>
+                    <button class="navbar-toggler border-0 p-0 text-white" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#navbarNav">
+                        <i class="bi bi-list fs-2"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="container-fluid hero-section py-5 reveal">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-12 col-lg-6 hero-text text-center text-lg-start mb-5 mb-lg-0">
+                    <span
+                        class="badge bg-purple-subtle text-purple py-2 px-3 rounded-pill mb-3 fw-bold tracking-wide animate-fade-in-up delay-1">⚡
+                        UNDER 10 MIN DELIVERY</span>
+                    <h1 class="display-1 fw-black text-white mb-4 lh-sm animate-fade-in-up delay-2">
+                        Groceries.<br>
+                        <span class="text-lime text-gradient-lime">In a flash.</span>
+                    </h1>
+                    <p class="lead mb-5 fw-light text-light text-opacity-75 animate-fade-in-up delay-3 px-md-5 px-lg-0">
+                        Your favorite snacks, fresh produce, and midnight cravings delivered at warp speed.
+                        Experience the next generation of quick commerce.
+                    </p>
+                    <div
+                        class="d-flex flex-wrap gap-3 justify-content-center justify-content-lg-start animate-fade-in-up delay-3">
+                        <button class="btn btn-lime btn-lg rounded-pill px-5 py-3 fw-bold shadow-lime">Start Shopping <i
+                                class="bi bi-arrow-right"></i></button>
+                        <button class="btn btn-outline-light btn-lg rounded-pill px-4 py-3 fw-bold">Download
+                            App</button>
+                    </div>
+                </div>
+                <div class="col-12 col-lg-6 position-relative text-center hero-img-container">
+                    <!-- Placeholder for Hero Image, will be updated -->
+                    <div class="hero-image-placeholder rounded-4 d-flex align-items-center justify-content-center bg-dark border border-secondary"
+                        style="height: 400px; overflow: hidden; position: relative;">
+                        <img id="hero-img-main"
+                            src="assets/img/hero.jpg"
+                            alt="Groceries flying" class="img-fluid w-100 h-100 object-fit-cover opacity-75">
+                    </div>
+                    <!-- Floating elements -->
+                    <div
+                        class="floating-badge bg-white text-dark shadow-sm position-absolute top-0 start-0 translate-middle-y ms-4 p-3 rounded-4 d-flex align-items-center gap-2">
+                        <div class="bg-lime p-2 rounded-circle"><i class="bi bi-check2-circle fs-5"></i></div>
+                        <div class="text-start lh-sm">
+                            <small class="d-block text-muted fw-bold">Delivered in</small>
+                            <span class="fw-black fs-5">8 min</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Flash Deals Section -->
+    <section class="container-fluid py-0 reveal" id="flash-deals">
+        <div class="container pb-5">
+            <div class="flash-deals-banner rounded-5 p-4 p-md-5 overflow-hidden position-relative">
+                <div class="row align-items-center position-relative z-1">
+                    <div class="col-lg-7">
+                        <div class="d-flex align-items-center gap-2 mb-3">
+                            <span class="badge bg-purple p-2 animate-pulse"><i class="bi bi-lightning-fill"></i> FLASH
+                                DEAL</span>
+                            <span class="text-white-50 fw-bold small">ENDS IN:</span>
+                            <div class="d-flex gap-2 ms-2" id="countdown">
+                                <div class="bg-black bg-opacity-50 px-2 py-1 rounded text-lime fw-black" id="cd-m">15
+                                </div>
+                                <span class="text-white">:</span>
+                                <div class="bg-black bg-opacity-50 px-2 py-1 rounded text-lime fw-black" id="cd-s">00
+                                </div>
+                            </div>
+                        </div>
+                        <h2 class="display-4 fw-black text-white mb-3">Mega Snack Box <span class="text-purple">50%
+                                OFF</span></h2>
+                        <p class="text-white-50 mb-4 fs-5">Includes 12 premium snacks, 4 drinks and a limited edition
+                            Zolt sticker pack.</p>
+
+                        <div class="mb-4" style="max-width: 400px;">
+                            <div class="d-flex justify-content-between mb-2">
+                                <span class="text-white small fw-bold">ONLY 14 LEFT IN STOCK</span>
+                                <span class="text-purple small fw-bold">86% SOLD</span>
+                            </div>
+                            <div class="progress-urgency">
+                                <div class="progress-urgency-bar" style="width: 86%"></div>
+                            </div>
+                        </div>
+                        <button class="btn btn-purple btn-lg px-5 py-3 rounded-pill fw-bold">Grab It Now</button>
+                    </div>
+                </div>
+                <!-- Abstract visual decor -->
+                <div class="position-absolute top-50 end-0 translate-middle-y opacity-25 d-none d-lg-block"
+                    style="font-size: 20rem; color: var(--purple); transform: rotate(-15deg) translateX(30%);">
+                    <i class="bi bi-gift-fill"></i>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features / Why Zolt Section -->
+    <section class="container py-5 reveal" id="features">
+        <div class="row g-4 text-center">
+            <div class="col-12 col-md-4">
+                <div class="p-4 rounded-4 bg-dark border border-secondary border-opacity-25 h-100 feature-card">
+                    <div class="bg-lime text-dark d-inline-flex align-items-center justify-content-center rounded-circle mb-3 shadow-lime"
+                        style="width: 60px; height: 60px;">
+                        <i class="bi bi-clock-history fs-3"></i>
+                    </div>
+                    <h5 class="fw-bold text-white mb-2">10-Min Delivery</h5>
+                    <p class="text-light text-opacity-75 mb-0">We don't do waiting. Get your stuff delivered before you
+                        even start missing it.</p>
+                </div>
+            </div>
+            <div class="col-12 col-md-4">
+                <div class="p-4 rounded-4 bg-dark border border-secondary border-opacity-25 h-100 feature-card">
+                    <div class="bg-purple text-white d-inline-flex align-items-center justify-content-center rounded-circle mb-3"
+                        style="width: 60px; height: 60px; box-shadow: 0 4px 15px rgba(157, 78, 221, 0.4);">
+                        <i class="bi bi-basket-fill fs-3"></i>
+                    </div>
+                    <h5 class="fw-bold text-white mb-2">Crazy Fresh</h5>
+                    <p class="text-light text-opacity-75 mb-0">Sourced directly from top brands & local farms. Quality
+                        you can literally taste.</p>
+                </div>
+            </div>
+            <div class="col-12 col-md-4">
+                <div class="p-4 rounded-4 bg-dark border border-secondary border-opacity-25 h-100 feature-card">
+                    <div class="bg-lime text-dark d-inline-flex align-items-center justify-content-center rounded-circle mb-3 shadow-lime"
+                        style="width: 60px; height: 60px;">
+                        <i class="bi bi-tags-fill fs-3"></i>
+                    </div>
+                    <h5 class="fw-bold text-white mb-2">Hot Prices</h5>
+                    <p class="text-light text-opacity-75 mb-0">Daily deals that hit different. More savings on the stuff
+                        you actually want.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Categories -->
+    <section class="container py-5 mt-4 reveal" id="categories">
+        <div class="d-flex justify-content-between align-items-end mb-4">
+            <h2 class="fw-bold m-0">Explore Categories</h2>
+            <a href="category.html" class="text-lime fw-semibold text-decoration-none">View All <i
+                    class="bi bi-arrow-right"></i></a>
+        </div>
+        <div class="row g-3">
+            <!-- Category Item -->
+            <div class="col-6 col-md-4 col-lg-2">
+                <a href="category.html?cat=fresh"
+                    class="card category-card h-100 text-center text-decoration-none border-0 bg-dark-subtle">
+                    <div class="card-body py-4">
+                        <span class="display-5 d-block mb-2">🥑</span>
+                        <h6 class="card-title text-white fw-bold m-0">Fresh</h6>
+                    </div>
+                </a>
+            </div>
+            <!-- Category Item -->
+            <div class="col-6 col-md-4 col-lg-2">
+                <a href="category.html?cat=snacks"
+                    class="card category-card h-100 text-center text-decoration-none border-0 bg-dark-subtle">
+                    <div class="card-body py-4">
+                        <span class="display-5 d-block mb-2">🥨</span>
+                        <h6 class="card-title text-white fw-bold m-0">Snacks</h6>
+                    </div>
+                </a>
+            </div>
+            <!-- Category Item -->
+            <div class="col-6 col-md-4 col-lg-2">
+                <a href="category.html?cat=energy"
+                    class="card category-card h-100 text-center text-decoration-none border-0 bg-dark-subtle">
+                    <div class="card-body py-4">
+                        <span class="display-5 d-block mb-2">⚡</span>
+                        <h6 class="card-title text-white fw-bold m-0">Energy</h6>
+                    </div>
+                </a>
+            </div>
+            <!-- Category Item -->
+            <div class="col-6 col-md-4 col-lg-2">
+                <a href="category.html?cat=dairy"
+                    class="card category-card h-100 text-center text-decoration-none border-0 bg-dark-subtle">
+                    <div class="card-body py-4">
+                        <span class="display-5 d-block mb-2">🥛</span>
+                        <h6 class="card-title text-white fw-bold m-0">Dairy</h6>
+                    </div>
+                </a>
+            </div>
+            <!-- Category Item -->
+            <div class="col-6 col-md-4 col-lg-2">
+                <a href="category.html?cat=fresh"
+                    class="card category-card h-100 text-center text-decoration-none border-0 bg-dark-subtle">
+                    <div class="card-body py-4">
+                        <span class="display-5 d-block mb-2">🥩</span>
+                        <h6 class="card-title text-white fw-bold m-0">Meat</h6>
+                    </div>
+                </a>
+            </div>
+            <!-- Category Item -->
+            <div class="col-6 col-md-4 col-lg-2">
+                <a href="category.html?cat=dairy"
+                    class="card category-card h-100 text-center text-decoration-none border-0 bg-dark-subtle">
+                    <div class="card-body py-4">
+                        <span class="display-5 d-block mb-2">🍦</span>
+                        <h6 class="card-title text-white fw-bold m-0">Ice Cream</h6>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Animated Stats Section -->
+    <section class="container-fluid py-5 bg-black border-top border-bottom border-white border-opacity-5 reveal">
+        <div class="container">
+            <div class="row g-4 text-center">
+                <div class="col-6 col-md-3 stat-card">
+                    <h2 class="stat-number" data-target="1000000">0</h2>
+                    <p class="text-white-50 fw-bold text-uppercase small tracking-widest">Orders Delivered</p>
+                </div>
+                <div class="col-6 col-md-3 stat-card">
+                    <h2 class="stat-number" data-target="50000">0</h2>
+                    <p class="text-white-50 fw-bold text-uppercase small tracking-widest">Happy Customers</p>
+                </div>
+                <div class="col-6 col-md-3 stat-card">
+                    <h2 class="stat-number" data-target="10">0</h2>
+                    <p class="text-white-50 fw-bold text-uppercase small tracking-widest">Cities Covered</p>
+                </div>
+                <div class="col-6 col-md-3 stat-card">
+                    <h2 class="stat-number" data-target="8">0</h2>
+                    <p class="text-white-50 fw-bold text-uppercase small tracking-widest">Avg Delivery (Min)</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Promo Banners Section -->
+    <section class="container py-4 reveal" id="promos">
+        <div class="row g-4">
+            <div class="col-12 col-md-6">
+                <div class="card bg-purple border-0 h-100 rounded-4 overflow-hidden position-relative">
+                    <div
+                        class="card-body p-4 p-lg-5 position-relative z-1 d-flex flex-column justify-content-center h-100">
+                        <span class="badge bg-white text-purple align-self-start mb-3 fw-bold">WEEKEND DEAL</span>
+                        <h3 class="fw-bold text-white mb-2 display-6">Snack Attack</h3>
+                        <p class="text-white text-opacity-75 mb-4 fs-5">Get 30% off all chips and sodas this weekend.
+                            Don't lack the snacks.</p>
+                        <button
+                            class="btn btn-light text-purple rounded-pill px-4 py-2 fw-bold align-self-start shadow-sm">Claim
+                            Offer</button>
+                    </div>
+                    <!-- Decorative Element -->
+                    <div class="position-absolute top-0 end-0 h-100 w-50 bg-white opacity-10"
+                        style="clip-path: polygon(20% 0, 100% 0, 100% 100%, 0% 100%);"></div>
+                </div>
+            </div>
+            <div class="col-12 col-md-6">
+                <div class="card bg-lime border-0 h-100 rounded-4 overflow-hidden position-relative">
+                    <div
+                        class="card-body p-4 p-lg-5 position-relative z-1 d-flex flex-column justify-content-center h-100 text-dark">
+                        <span class="badge bg-black text-lime align-self-start mb-3 fw-bold">NEW ARRIVAL</span>
+                        <h3 class="fw-bold mb-2 display-6">Fresh Drops</h3>
+                        <p class="text-dark text-opacity-75 mb-4 fs-5">We just stocked up on prime hydration and new
+                            energy flavors.</p>
+                        <button
+                            class="btn btn-dark text-lime rounded-pill px-4 py-2 fw-bold align-self-start shadow-sm">Shop
+                            Now</button>
+                    </div>
+                    <!-- Decorative Element -->
+                    <div class="position-absolute border border-black rounded-circle opacity-10"
+                        style="width: 300px; height: 300px; bottom: -100px; right: -50px; border-width: 40px !important;">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Product Grid: Trending Now -->
+    <section class="container py-5 reveal" id="trending">
+        <h2 class="fw-bold mb-4">Trending Now 🔥</h2>
+        <div class="row g-4" id="productGrid">
+            <!-- Products will be dynamically injected here to keep HTML clean, or listed statically -->
+            <!-- We'll statically list a few based on requirements -->
+
+            <!-- Product 1 -->
+            <div class="col-12 col-sm-6 col-md-6 col-lg-4 col-xl-3">
+                <div class="card h-100 product-card bg-dark border-secondary border-opacity-25" data-id="1">
+                    <div class="position-relative p-3 product-img-wrapper text-center">
+                        <div class="placeholder-img rounded-4 bg-secondary bg-opacity-10 d-flex align-items-center justify-content-center"
+                            style="height: 180px; overflow: hidden;">
+                            <img src="assets/img/avocado.jpg"
+                                id="img-avocado" class="card-img-top img-fluid object-fit-contain h-100 w-100 rounded-3"
+                                alt="Fresh Avocado">
+                        </div>
+                        <span class="badge bg-purple position-absolute top-0 start-0 m-3 z-1 shadow-sm">-20%</span>
+                        <button
+                            class="btn p-0 position-absolute top-0 end-0 m-3 z-1 text-white-50 hover-text-purple wishlist-btn"
+                            aria-label="Add to wishlist">
+                            <i class="bi bi-heart fs-4"></i>
+                        </button>
+                    </div>
+                    <div class="card-body d-flex flex-column pt-0">
+                        <small class="text-lime fw-semibold mb-1">Fresh Produce</small>
+                        <h6 class="card-title text-white fw-bold">Organic Hass Avocado</h6>
+                        <p class="text-light text-opacity-50 small mb-3">2 pcs (Approx. 400g)</p>
+                        <div class="mt-auto d-flex align-items-center justify-content-between">
+                            <div>
+                                <p class="fw-bold fs-5 text-white m-0">$3.99 <small
+                                        class="text-decoration-line-through text-muted fs-6">$4.99</small></p>
+                            </div>
+                            <button class="btn btn-lime rounded-circle shadow-lime add-to-cart-btn"
+                                style="width: 40px; height: 40px;" data-id="1" data-name="Organic Hass Avocado"
+                                data-price="3.99" aria-label="Add to cart">
+                                <i class="bi bi-plus-lg"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product 2 -->
+            <div class="col-12 col-sm-6 col-md-6 col-lg-4 col-xl-3">
+                <div class="card h-100 product-card bg-dark border-secondary border-opacity-25" data-id="2">
+                    <div class="position-relative p-3 product-img-wrapper text-center">
+                        <div class="placeholder-img rounded-4 bg-secondary bg-opacity-10 d-flex align-items-center justify-content-center"
+                            style="height: 180px; overflow: hidden;">
+                            <img src="assets/img/chips.jpg"
+                                id="img-chips" class="card-img-top img-fluid object-fit-contain h-100 w-100 rounded-3"
+                                alt="Spicy Nacho Chips">
+                        </div>
+                        <button
+                            class="btn p-0 position-absolute top-0 end-0 m-3 z-1 text-white-50 hover-text-purple wishlist-btn"
+                            aria-label="Add to wishlist">
+                            <i class="bi bi-heart fs-4"></i>
+                        </button>
+                    </div>
+                    <div class="card-body d-flex flex-column pt-0">
+                        <small class="text-lime fw-semibold mb-1">Snacks</small>
+                        <h6 class="card-title text-white fw-bold">Fiery Nacho Chips</h6>
+                        <p class="text-light text-opacity-50 small mb-3">150g pack</p>
+                        <div class="mt-auto d-flex align-items-center justify-content-between">
+                            <div>
+                                <p class="fw-bold fs-5 text-white m-0">$2.49</p>
+                            </div>
+                            <button class="btn btn-lime rounded-circle shadow-lime add-to-cart-btn"
+                                style="width: 40px; height: 40px;" data-id="2" data-name="Fiery Nacho Chips"
+                                data-price="2.49" aria-label="Add to cart">
+                                <i class="bi bi-plus-lg"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product 3 -->
+            <div class="col-12 col-sm-6 col-md-6 col-lg-4 col-xl-3">
+                <div class="card h-100 product-card bg-dark border-secondary border-opacity-25" data-id="3">
+                    <div class="position-relative p-3 product-img-wrapper text-center">
+                        <div class="placeholder-img rounded-4 bg-secondary bg-opacity-10 d-flex align-items-center justify-content-center"
+                            style="height: 180px; overflow: hidden;">
+                            <img src="assets/img/milk.jpg"
+                                id="img-milk" class="card-img-top img-fluid object-fit-contain h-100 w-100 rounded-3"
+                                alt="Fresh Milk">
+                        </div>
+                        <button
+                            class="btn p-0 position-absolute top-0 end-0 m-3 z-1 text-white-50 hover-text-purple wishlist-btn"
+                            aria-label="Add to wishlist">
+                            <i class="bi bi-heart fs-4"></i>
+                        </button>
+                    </div>
+                    <div class="card-body d-flex flex-column pt-0">
+                        <small class="text-lime fw-semibold mb-1">Dairy</small>
+                        <h6 class="card-title text-white fw-bold">Premium Oat Milk</h6>
+                        <p class="text-light text-opacity-50 small mb-3">1L Carton</p>
+                        <div class="mt-auto d-flex align-items-center justify-content-between">
+                            <div>
+                                <p class="fw-bold fs-5 text-white m-0">$4.50</p>
+                            </div>
+                            <button class="btn btn-lime rounded-circle shadow-lime add-to-cart-btn"
+                                style="width: 40px; height: 40px;" data-id="3" data-name="Premium Oat Milk"
+                                data-price="4.50" aria-label="Add to cart">
+                                <i class="bi bi-plus-lg"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product 4 -->
+            <div class="col-12 col-sm-6 col-md-6 col-lg-4 col-xl-3">
+                <div class="card h-100 product-card bg-dark border-secondary border-opacity-25" data-id="4">
+                    <div class="position-relative p-3 product-img-wrapper text-center">
+                        <div class="placeholder-img rounded-4 bg-secondary bg-opacity-10 d-flex align-items-center justify-content-center"
+                            style="height: 180px; overflow: hidden;">
+                            <img src="assets/img/energy.jpg"
+                                class="card-img-top img-fluid object-fit-contain h-100 w-100 rounded-3 filter-contrast"
+                                alt="Energy Drink">
+                        </div>
+                        <span class="badge bg-purple position-absolute top-0 start-0 m-3 z-1 shadow-sm">NEW</span>
+                        <button
+                            class="btn p-0 position-absolute top-0 end-0 m-3 z-1 text-white-50 hover-text-purple wishlist-btn"
+                            aria-label="Add to wishlist">
+                            <i class="bi bi-heart fs-4"></i>
+                        </button>
+                    </div>
+                    <div class="card-body d-flex flex-column pt-0 mt-3">
+                        <small class="text-lime fw-semibold mb-1">Energy</small>
+                        <h6 class="card-title text-white fw-bold">Volt Energy Drink</h6>
+                        <p class="text-light text-opacity-50 small mb-3">500ml Can</p>
+                        <div class="mt-auto d-flex align-items-center justify-content-between">
+                            <div>
+                                <p class="fw-bold fs-5 text-white m-0">$3.00</p>
+                            </div>
+                            <button class="btn btn-lime rounded-circle shadow-lime add-to-cart-btn"
+                                style="width: 40px; height: 40px;" data-id="4" data-name="Volt Energy Drink"
+                                data-price="3.00" aria-label="Add to cart">
+                                <i class="bi bi-plus-lg"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Product Grid: Daily Staples -->
+    <section class="container py-5 reveal" id="staples">
+        <div class="d-flex justify-content-between align-items-end mb-4">
+            <h2 class="fw-bold m-0">Daily Staples 🍞</h2>
+            <a href="#" class="text-lime fw-semibold text-decoration-none">View All <i
+                    class="bi bi-arrow-right"></i></a>
+        </div>
+        <div class="row g-4" id="staplesGrid">
+            <!-- Product 5 -->
+            <div class="col-12 col-sm-6 col-md-6 col-lg-4 col-xl-3">
+                <div class="card h-100 product-card bg-dark border-secondary border-opacity-25" data-id="5">
+                    <div class="position-relative p-3 product-img-wrapper text-center">
+                        <div class="placeholder-img rounded-4 bg-secondary bg-opacity-10 d-flex align-items-center justify-content-center"
+                            style="height: 180px; overflow: hidden;">
+                            <img src="assets/img/bread.jpg"
+                                class="card-img-top img-fluid object-fit-contain h-100 w-100 rounded-3"
+                                alt="Whole Wheat Bread">
+                        </div>
+                        <button
+                            class="btn p-0 position-absolute top-0 end-0 m-3 z-1 text-white-50 hover-text-purple wishlist-btn"
+                            aria-label="Add to wishlist">
+                            <i class="bi bi-heart fs-4"></i>
+                        </button>
+                    </div>
+                    <div class="card-body d-flex flex-column pt-0">
+                        <small class="text-lime fw-semibold mb-1">Bakery</small>
+                        <h6 class="card-title text-white fw-bold">Whole Wheat Bread</h6>
+                        <p class="text-light text-opacity-50 small mb-3">400g Loaf</p>
+                        <div class="mt-auto d-flex align-items-center justify-content-between">
+                            <div>
+                                <p class="fw-bold fs-5 text-white m-0">$2.99</p>
+                            </div>
+                            <button class="btn btn-lime rounded-circle shadow-lime add-to-cart-btn"
+                                style="width: 40px; height: 40px;" data-id="5" data-name="Whole Wheat Bread"
+                                data-price="2.99" aria-label="Add to cart"><i class="bi bi-plus-lg"></i></button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product 6 -->
+            <div class="col-12 col-sm-6 col-md-6 col-lg-4 col-xl-3">
+                <div class="card h-100 product-card bg-dark border-secondary border-opacity-25" data-id="6">
+                    <div class="position-relative p-3 product-img-wrapper text-center">
+                        <div class="placeholder-img rounded-4 bg-secondary bg-opacity-10 d-flex align-items-center justify-content-center"
+                            style="height: 180px; overflow: hidden;">
+                            <img src="assets/img/eggs.jpg"
+                                class="card-img-top img-fluid object-fit-contain h-100 w-100 rounded-3"
+                                alt="Dozen Eggs">
+                        </div>
+                        <span class="badge bg-purple position-absolute top-0 start-0 m-3 z-1 shadow-sm">HOT DEAL</span>
+                        <button
+                            class="btn p-0 position-absolute top-0 end-0 m-3 z-1 text-white-50 hover-text-purple wishlist-btn"
+                            aria-label="Add to wishlist">
+                            <i class="bi bi-heart fs-4"></i>
+                        </button>
+                    </div>
+                    <div class="card-body d-flex flex-column pt-0">
+                        <small class="text-lime fw-semibold mb-1">Dairy & Eggs</small>
+                        <h6 class="card-title text-white fw-bold">Farm Fresh Eggs</h6>
+                        <p class="text-light text-opacity-50 small mb-3">1 Dozen (Large)</p>
+                        <div class="mt-auto d-flex align-items-center justify-content-between">
+                            <div>
+                                <p class="fw-bold fs-5 text-white m-0">$4.20 <small
+                                        class="text-decoration-line-through text-muted fs-6">$5.00</small></p>
+                            </div>
+                            <button class="btn btn-lime rounded-circle shadow-lime add-to-cart-btn"
+                                style="width: 40px; height: 40px;" data-id="6" data-name="Farm Fresh Eggs"
+                                data-price="4.20" aria-label="Add to cart"><i class="bi bi-plus-lg"></i></button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product 7 -->
+            <div class="col-12 col-sm-6 col-md-6 col-lg-4 col-xl-3">
+                <div class="card h-100 product-card bg-dark border-secondary border-opacity-25" data-id="7">
+                    <div class="position-relative p-3 product-img-wrapper text-center">
+                        <div class="placeholder-img rounded-4 bg-secondary bg-opacity-10 d-flex align-items-center justify-content-center"
+                            style="height: 180px; overflow: hidden;">
+                            <img src="assets/img/water.jpg"
+                                class="card-img-top img-fluid object-fit-contain h-100 w-100 rounded-3 mix-blend-mode-multiply"
+                                alt="Bottled Water">
+                        </div>
+                    </div>
+                    <div class="card-body d-flex flex-column pt-0">
+                        <small class="text-lime fw-semibold mb-1">Drinks</small>
+                        <h6 class="card-title text-white fw-bold">Spring Water</h6>
+                        <p class="text-light text-opacity-50 small mb-3">6 x 500ml Pack</p>
+                        <div class="mt-auto d-flex align-items-center justify-content-between">
+                            <div>
+                                <p class="fw-bold fs-5 text-white m-0">$3.50</p>
+                            </div>
+                            <button class="btn btn-lime rounded-circle shadow-lime add-to-cart-btn"
+                                style="width: 40px; height: 40px;" data-id="7" data-name="Spring Water"
+                                data-price="3.50" aria-label="Add to cart"><i class="bi bi-plus-lg"></i></button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product 8 -->
+            <div class="col-12 col-sm-6 col-md-6 col-lg-4 col-xl-3">
+                <div class="card h-100 product-card bg-dark border-secondary border-opacity-25" data-id="8">
+                    <div class="position-relative p-3 product-img-wrapper text-center">
+                        <div class="placeholder-img rounded-4 bg-secondary bg-opacity-10 d-flex align-items-center justify-content-center"
+                            style="height: 180px; overflow: hidden;">
+                            <img src="assets/img/salad.jpg"
+                                class="card-img-top img-fluid object-fit-contain h-100 w-100 rounded-3"
+                                alt="Salad Greens">
+                        </div>
+                    </div>
+                    <div class="card-body d-flex flex-column pt-0 mt-3">
+                        <small class="text-lime fw-semibold mb-1">Fresh Produce</small>
+                        <h6 class="card-title text-white fw-bold">Mixed Salad Greens</h6>
+                        <p class="text-light text-opacity-50 small mb-3">150g Box</p>
+                        <div class="mt-auto d-flex align-items-center justify-content-between">
+                            <div>
+                                <p class="fw-bold fs-5 text-white m-0">$2.80</p>
+                            </div>
+                            <button class="btn btn-lime rounded-circle shadow-lime add-to-cart-btn"
+                                style="width: 40px; height: 40px;" data-id="8" data-name="Mixed Salad Greens"
+                                data-price="2.80" aria-label="Add to cart"><i class="bi bi-plus-lg"></i></button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Featured Brands Marquee -->
+    <section
+        class="container-fluid py-5 overflow-hidden bg-white bg-opacity-10 reveal border-top border-bottom border-secondary border-opacity-25"
+        id="brands">
+        <div class="container text-center mb-4">
+            <h5 class="text-white text-opacity-50 fw-bold tracking-wide text-uppercase m-0">Brands that trust us</h5>
+        </div>
+        <div class="marquee-wrapper w-100 overflow-hidden" style="white-space: nowrap;">
+            <div class="marquee-content d-inline-flex gap-5 align-items-center"
+                style="animation: scroll 20s linear infinite;">
+                <!-- Using text/icons as placeholders for brand logos -->
+                <div class="brand-item fs-2 fw-black text-secondary">COCA-COLA</div>
+                <div class="brand-item fs-2 fw-black text-secondary">LAYS</div>
+                <div class="brand-item fs-2 fw-black text-secondary">NESTLE</div>
+                <div class="brand-item fs-2 fw-black text-secondary">RED BULL</div>
+                <div class="brand-item fs-2 fw-black text-secondary">KELLOGG'S</div>
+                <div class="brand-item fs-2 fw-black text-secondary">OREO</div>
+                <div class="brand-item fs-2 fw-black text-secondary">MONSTER</div>
+                <!-- Duplicate for seamless scroll -->
+                <div class="brand-item fs-2 fw-black text-secondary">COCA-COLA</div>
+                <div class="brand-item fs-2 fw-black text-secondary">LAYS</div>
+                <div class="brand-item fs-2 fw-black text-secondary">NESTLE</div>
+                <div class="brand-item fs-2 fw-black text-secondary">RED BULL</div>
+                <div class="brand-item fs-2 fw-black text-secondary">KELLOGG'S</div>
+                <div class="brand-item fs-2 fw-black text-secondary">OREO</div>
+                <div class="brand-item fs-2 fw-black text-secondary">MONSTER</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Social Proof / Testimonials -->
+    <section class="container py-5 reveal" id="testimonials">
+        <h2 class="fw-bold mb-4 text-center">Don't Just Take Our Word For It</h2>
+        <div class="row g-4">
+            <div class="col-12 col-md-4">
+                <div class="card bg-dark border-secondary border-opacity-25 h-100 p-4 rounded-4">
+                    <div class="d-flex text-lime mb-3">
+                        <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                            class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                    </div>
+                    <p class="text-light text-opacity-75 flex-grow-1">"Literally saved my movie night. I ordered popcorn
+                        and sodas and it was at my door before the trailers even finished. Wild."</p>
+                    <div class="d-flex align-items-center mt-3 gap-3">
+                        <img src="assets/img/user1.jpg"
+                            alt="User" class="rounded-circle object-fit-cover" style="width: 48px; height: 48px;">
+                        <div>
+                            <h6 class="text-white mb-0 fw-bold">Sarah J.</h6>
+                            <small class="text-muted">Midnight Snacker</small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-12 col-md-4">
+                <div class="card bg-dark border-secondary border-opacity-25 h-100 p-4 rounded-4">
+                    <div class="d-flex text-lime mb-3">
+                        <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                            class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                    </div>
+                    <p class="text-light text-opacity-75 flex-grow-1">"The fresh produce actually looks like the
+                        pictures. Avocados were perfect. No more sad grocery store trips for me."</p>
+                    <div class="d-flex align-items-center mt-3 gap-3">
+                        <img src="assets/img/user2.jpg"
+                            alt="User" class="rounded-circle object-fit-cover" style="width: 48px; height: 48px;">
+                        <div>
+                            <h6 class="text-white mb-0 fw-bold">Mike T.</h6>
+                            <small class="text-muted">Meal Prep King</small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-12 col-md-4">
+                <div class="card bg-dark border-secondary border-opacity-25 h-100 p-4 rounded-4">
+                    <div class="d-flex text-lime mb-3">
+                        <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                            class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                    </div>
+                    <p class="text-light text-opacity-75 flex-grow-1">"Bro, 8 minutes. I thought the app was glitching
+                        when it said 'Arriving'. Fastest delivery I've ever experienced."</p>
+                    <div class="d-flex align-items-center mt-3 gap-3">
+                        <img src="assets/img/user3.jpg"
+                            alt="User" class="rounded-circle object-fit-cover" style="width: 48px; height: 48px;">
+                        <div>
+                            <h6 class="text-white mb-0 fw-bold">Alex R.</h6>
+                            <small class="text-muted">Gamer</small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quick Recipes Section -->
+    <section class="container py-5 reveal" id="recipes">
+        <div class="d-flex justify-content-between align-items-end mb-4">
+            <h2 class="fw-bold m-0">Quick Bites In 10 Mins 🍳</h2>
+            <a href="#" class="text-lime fw-semibold text-decoration-none d-none d-sm-block">All Recipes <i
+                    class="bi bi-arrow-right"></i></a>
+        </div>
+        <div class="row g-4">
+            <div class="col-12 col-md-6">
+                <div class="card bg-dark border-0 text-white rounded-4 overflow-hidden position-relative h-100">
+                    <img src="assets/img/pizza.jpg"
+                        class="card-img h-100 object-fit-cover opacity-50" alt="Pizza" style="min-height: 250px;">
+                    <div class="card-img-overlay d-flex flex-column justify-content-end p-4"
+                        style="background: linear-gradient(to top, rgba(0,0,0,0.9), transparent);">
+                        <h4 class="card-title fw-bold">10-Min Mug Pizza</h4>
+                        <p class="card-text text-light text-opacity-75 mb-3">Craving pizza but no time? We got you.</p>
+                        <button class="btn btn-lime rounded-pill fw-bold align-self-start btn-sm px-3">Buy
+                            Ingredients</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-12 col-md-6">
+                <div class="card bg-dark border-0 text-white rounded-4 overflow-hidden position-relative h-100">
+                    <img src="assets/img/smoothie.jpg"
+                        class="card-img h-100 object-fit-cover opacity-50" alt="Smoothie" style="min-height: 250px;">
+                    <div class="card-img-overlay d-flex flex-column justify-content-end p-4"
+                        style="background: linear-gradient(to top, rgba(0,0,0,0.9), transparent);">
+                        <h4 class="card-title fw-bold">Pre-Workout Smoothie</h4>
+                        <p class="card-text text-light text-opacity-75 mb-3">Blend, chug, and hit the gym.</p>
+                        <button class="btn btn-lime rounded-pill fw-bold align-self-start btn-sm px-3">Buy
+                            Ingredients</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Order Tracking Demo Section -->
+    <section class="container py-5 reveal" id="order-tracking">
+        <div class="row align-items-center g-5">
+            <div class="col-lg-5">
+                <h2 class="display-5 fw-black text-white mb-4">Track Your Warp Speed Delivery</h2>
+                <p class="text-white-50 mb-5 fs-5">Zolt isn't just fast; it's transparent. Monitor every second of your
+                    order's journey from our dark store to your doorstep.</p>
+
+                <div class="tracking-stepper">
+                    <div class="tracking-step completed">
+                        <div class="step-icon"><i class="bi bi-receipt"></i></div>
+                        <h6 class="text-white fw-bold mb-1">Order Placed</h6>
+                        <p class="text-white-50 small">12:05 PM - We received your list!</p>
+                    </div>
+                    <div class="tracking-step completed">
+                        <div class="step-icon"><i class="bi bi-box-seam"></i></div>
+                        <h6 class="text-white fw-bold mb-1">Packed with Care</h6>
+                        <p class="text-white-50 small">12:06 PM - Everything's ready to go.</p>
+                    </div>
+                    <div class="tracking-step active">
+                        <div class="step-icon"><i class="bi bi-bicycle"></i></div>
+                        <h6 class="text-white fw-bold mb-1">Out for Delivery</h6>
+                        <p class="text-white-50 small">12:08 PM - Rider is 2 mins away.</p>
+                    </div>
+                    <div class="tracking-step">
+                        <div class="step-icon"><i class="bi bi-house-check"></i></div>
+                        <h6 class="text-white fw-bold mb-1">Delivered</h6>
+                        <p class="text-white-50 small">Expected by 12:13 PM</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-7">
+                <!-- Mock Map / Tracking UI -->
+                <div class="glass-card rounded-5 p-2 position-relative overflow-hidden" style="height: 450px;">
+                    <img src="https://images.unsplash.com/photo-1526778548025-fa2f459cd5c1?q=80&w=1200&auto=format&fit=crop"
+                        class="w-100 h-100 object-fit-cover rounded-4 opacity-50" alt="Map">
+                    <div class="position-absolute top-50 start-50 translate-middle">
+                        <div class="bg-lime p-3 rounded-circle shadow-lime float-anim">
+                            <i class="bi bi-bicycle fs-2"></i>
+                        </div>
+                    </div>
+                    <div class="position-absolute bottom-0 start-0 w-100 p-4">
+                        <div class="glass-pill p-3 rounded-4 d-flex align-items-center justify-content-between">
+                            <div class="d-flex align-items-center gap-3">
+                                <img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?q=80&w=100&auto=format&fit=crop"
+                                    class="rounded-circle" style="width: 40px; height: 40px;" alt="Rider">
+                                <div>
+                                    <h6 class="text-white fw-bold mb-0">Rahul (Your Rider)</h6>
+                                    <small class="text-white-50">⭐ 4.9 (2k+ deliveries)</small>
+                                </div>
+                            </div>
+                            <button class="btn btn-lime btn-sm rounded-pill px-3">Call Rahul</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Differentiator: Case Study -->
+    <section class="container-fluid py-5 bg-dark-subtle reveal" id="case-study">
+        <div class="container py-4">
+            <div class="text-center mb-5">
+                <span class="badge bg-lime-subtle text-lime mb-2 px-3 py-2 rounded-pill fw-bold">PORTFOLIO
+                    EXCLUSIVE</span>
+                <h2 class="display-5 fw-black text-white">Behind The Scenes</h2>
+            </div>
+
+            <div class="row g-4">
+                <div class="col-md-6">
+                    <div class="design-process-card h-100">
+                        <div class="d-flex align-items-center gap-3 mb-4">
+                            <div class="bg-purple p-3 rounded-4"><i class="bi bi-palette fs-3"></i></div>
+                            <h4 class="fw-bold m-0">Design System</h4>
+                        </div>
+                        <p class="text-white-50 mb-4">Built with a mobile-first, 8px spacing grid. The aesthetic
+                            balances high-contrast dark mode with high-energy 'Digital Lime' and 'Cyber Purple' accents
+                            to target Gen-Z consumers.</p>
+                        <div class="row g-2">
+                            <div class="col-4">
+                                <div class="rounded-3 p-3 bg-lime text-center"><small class="fw-bold">#C6FF00</small>
+                                </div>
+                            </div>
+                            <div class="col-4">
+                                <div class="rounded-3 p-3 bg-purple text-center"><small class="fw-bold">#9D4EDD</small>
+                                </div>
+                            </div>
+                            <div class="col-4">
+                                <div class="rounded-3 p-3 bg-black text-center border border-secondary"><small
+                                        class="fw-bold">#0A0A0A</small></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="design-process-card h-100">
+                        <div class="d-flex align-items-center gap-3 mb-4">
+                            <div class="bg-lime p-3 rounded-4 text-dark"><i class="bi bi-code-slash fs-3"></i></div>
+                            <h4 class="fw-bold m-0">Technical Stack</h4>
+                        </div>
+                        <ul class="list-unstyled d-flex flex-column gap-3 text-white-50">
+                            <li><i class="bi bi-check-circle-fill text-lime me-2"></i> <strong>Bootstrap 5:</strong>
+                                Layout & Grid System</li>
+                            <li><i class="bi bi-check-circle-fill text-lime me-2"></i> <strong>Vanilla JS:</strong>
+                                Custom logic & observer patterns</li>
+                            <li><i class="bi bi-check-circle-fill text-lime me-2"></i> <strong>LocalStorage:</strong>
+                                Persistent Cart/Wishlist</li>
+                            <li><i class="bi bi-check-circle-fill text-lime me-2"></i> <strong>Hardware Accel:</strong>
+                                Transform-based animations</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mobile Sticky Cart -->
+    <div class="sticky-mobile-cart d-md-none">
+        <button
+            class="btn btn-lime w-100 py-3 rounded-4 shadow-lg d-flex justify-content-between align-items-center px-4"
+            data-bs-toggle="offcanvas" data-bs-target="#cartOffcanvas">
+            <span class="fw-bold">View Your Bag</span>
+            <div class="d-flex align-items-center gap-2">
+                <span class="badge bg-black text-lime rounded-pill" id="mobileCartCount">0</span>
+                <i class="bi bi-arrow-right"></i>
+            </div>
+        </button>
+    </div>
+
+    <!-- App Download CTA -->
+    <section class="container-fluid py-5 bg-lime text-dark mt-5 reveal pointer-event"
+        style="clip-path: polygon(0 5%, 100% 0, 100% 95%, 0% 100%);">
+        <div class="container py-5 my-md-4 text-center">
+            <h1 class="display-3 fw-black mb-3">Get The App. Get $10 Off.</h1>
+            <p class="lead mb-5 fw-semibold opacity-75 max-w-75 mx-auto">First order is on us (almost). Download the app
+                to track orders in real-time, get exclusive drops, and experience warp speed.</p>
+            <div class="d-flex flex-wrap justify-content-center gap-3">
+                <button
+                    class="btn btn-dark btn-lg text-start px-4 py-3 rounded-4 d-flex align-items-center gap-3 shadow-lg hover-scale">
+                    <i class="bi bi-apple fs-1"></i>
+                    <div class="lh-sm">
+                        <small class="d-block text-light text-opacity-75" style="font-size: 0.8rem;">Download on
+                            the</small>
+                        <span class="fw-bold text-white fs-5">App Store</span>
+                    </div>
+                </button>
+                <button
+                    class="btn btn-dark btn-lg text-start px-4 py-3 rounded-4 d-flex align-items-center gap-3 shadow-lg hover-scale">
+                    <i class="bi bi-google-play fs-1"></i>
+                    <div class="lh-sm">
+                        <small class="d-block text-light text-opacity-75" style="font-size: 0.8rem;">GET IT ON</small>
+                        <span class="fw-bold text-white fs-5">Google Play</span>
+                    </div>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-black py-5 mt-5 border-top border-secondary border-opacity-25 reveal">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-12 col-lg-4">
+                    <a class="navbar-brand fw-bold fs-3 text-lime mb-3 d-inline-block" href="#">ZOLT<i
+                            class="bi bi-lightning-fill"></i></a>
+                    <p class="text-light text-opacity-75 pe-lg-5">
+                        The ultimate quick-commerce platform delivering your daily needs and midnight cravings at
+                        lightning speed.
+                    </p>
+                    <div class="d-flex gap-3 mt-4">
+                        <a href="#" class="btn btn-outline-light rounded-circle icon-btn"><i
+                                class="bi bi-instagram"></i></a>
+                        <a href="#" class="btn btn-outline-light rounded-circle icon-btn"><i
+                                class="bi bi-twitter-x"></i></a>
+                        <a href="#" class="btn btn-outline-light rounded-circle icon-btn"><i
+                                class="bi bi-tiktok"></i></a>
+                    </div>
+                </div>
+                <div class="col-6 col-lg-2 offset-lg-1">
+                    <h6 class="text-white fw-bold mb-3">Shop</h6>
+                    <ul class="list-unstyled d-flex flex-column gap-2 mb-0">
+                        <li><a href="#"
+                                class="text-light text-opacity-75 text-decoration-none footer-link">Categories</a></li>
+                        <li><a href="#" class="text-light text-opacity-75 text-decoration-none footer-link">Deals</a>
+                        </li>
+                        <li><a href="#" class="text-light text-opacity-75 text-decoration-none footer-link">New
+                                Arrivals</a></li>
+                    </ul>
+                </div>
+                <div class="col-6 col-lg-2">
+                    <h6 class="text-white fw-bold mb-3">Company</h6>
+                    <ul class="list-unstyled d-flex flex-column gap-2 mb-0">
+                        <li><a href="#" class="text-light text-opacity-75 text-decoration-none footer-link">About Us</a>
+                        </li>
+                        <li><a href="#" class="text-light text-opacity-75 text-decoration-none footer-link">Careers</a>
+                        </li>
+                        <li><a href="#" class="text-light text-opacity-75 text-decoration-none footer-link">Press</a>
+                        </li>
+                    </ul>
+                </div>
+                <div class="col-12 col-lg-3">
+                    <h6 class="text-white fw-bold mb-3">Download App</h6>
+                    <p class="text-light text-opacity-75 small">Get $10 off your first order on the app!</p>
+                    <div class="d-flex flex-column gap-2">
+                        <button
+                            class="btn btn-outline-secondary text-start px-3 py-2 rounded-3 d-flex align-items-center gap-3 w-100 app-btn">
+                            <i class="bi bi-apple fs-3"></i>
+                            <div class="lh-sm">
+                                <small class="d-block text-light text-opacity-75" style="font-size: 0.7rem;">Download on
+                                    the</small>
+                                <span class="fw-bold text-white">App Store</span>
+                            </div>
+                        </button>
+                        <button
+                            class="btn btn-outline-secondary text-start px-3 py-2 rounded-3 d-flex align-items-center gap-3 w-100 app-btn">
+                            <i class="bi bi-google-play fs-3"></i>
+                            <div class="lh-sm">
+                                <small class="d-block text-light text-opacity-75" style="font-size: 0.7rem;">GET IT
+                                    ON</small>
+                                <span class="fw-bold text-white">Google Play</span>
+                            </div>
+                        </button>
+                    </div>
+                </div>
+            </div>
+            <div
+                class="mt-5 pt-4 text-center text-light text-opacity-50 small border-top border-secondary border-opacity-10">
+                &copy; 2026 Zolt eCommerce. Copyright made and design by @Arpanishere67
+            </div>
+        </div>
+    </footer>
+
+    <!-- Cart Offcanvas -->
+    <div class="offcanvas offcanvas-end bg-dark border-start border-secondary border-opacity-25" tabindex="-1"
+        id="cartOffcanvas" aria-labelledby="cartOffcanvasLabel">
+        <div class="offcanvas-header border-bottom border-light border-opacity-10">
+            <h5 class="offcanvas-title text-white fw-bold" id="cartOffcanvasLabel">
+                <i class="bi bi-bag-check-fill text-lime me-2"></i> Your Cart (<span id="cartCountHeader">0</span>)
+            </h5>
+            <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas"
+                aria-label="Close"></button>
+        </div>
+        <div class="offcanvas-body p-0 d-flex flex-column h-100">
+            <!-- Free Shipping Progress -->
+            <div class="p-3 bg-secondary bg-opacity-10 border-bottom border-light border-opacity-10">
+                <p class="text-light small text-center mb-2 fw-semibold" id="shippingMessage">Add $15.00 more for <span
+                        class="text-lime">Free Shipping!</span></p>
+                <div class="progress" role="progressbar" aria-label="Free shipping progress" aria-valuenow="40"
+                    aria-valuemin="0" aria-valuemax="100" style="height: 6px;">
+                    <div class="progress-bar bg-lime rounded-pill" id="shippingProgress" style="width: 0%"></div>
+                </div>
+            </div>
+
+            <div class="p-3 flex-grow-1 overflow-auto" id="cartItemsContainer">
+                <!-- Cart items injected via JS -->
+                <div class="text-center text-light text-opacity-50 py-5 mt-5" id="emptyCartMessage">
+                    <i class="bi bi-cart-x fs-1 mb-3 d-block"></i>
+                    <p>Your cart is looking a little empty.</p>
+                    <button class="btn btn-outline-lime rounded-pill mt-2" data-bs-dismiss="offcanvas">Start
+                        Shopping</button>
+                </div>
+            </div>
+
+            <div class="p-3 bg-black border-top border-light border-opacity-10">
+                <div class="d-flex justify-content-between text-light text-opacity-75 mb-2">
+                    <span>Subtotal</span>
+                    <span id="cartSubtotal">$0.00</span>
+                </div>
+                <div class="d-flex justify-content-between text-light text-opacity-75 mb-3">
+                    <span>Delivery</span>
+                    <span id="cartDelivery">$0.00</span>
+                </div>
+                <div class="d-flex justify-content-between text-white fw-bold fs-5 mb-4">
+                    <span>Total</span>
+                    <span class="text-lime" id="cartTotal">$0.00</span>
+                </div>
+                <button
+                    class="btn btn-lime w-100 rounded-pill py-3 fw-bold fs-5 shadow-lime d-flex justify-content-between align-items-center"
+                    disabled id="checkoutBtn">
+                    <span>Checkout</span>
+                    <i class="bi bi-arrow-right"></i>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast Notification Container -->
+    <div class="toast-container position-fixed bottom-0 end-0 p-3" style="z-index: 1055;">
+        <div id="cartToast" class="toast align-items-center text-bg-dark border-0 rounded-4 shadow-lg hide" role="alert"
+            aria-live="assertive" aria-atomic="true">
+            <div class="d-flex">
+                <div class="toast-body d-flex align-items-center gap-3 fw-semibold">
+                    <div class="bg-lime p-2 rounded-circle text-dark d-flex align-items-center justify-content-center"
+                        style="width: 32px; height: 32px;">
+                        <i class="bi bi-check-lg"></i>
+                    </div>
+                    <span>Added to cart successfully!</span>
+                </div>
+                <button type="button" class="btn-close btn-close-white me-2 m-auto" data-bs-dismiss="toast"
+                    aria-label="Close"></button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Bootstrap Bundle with Popper -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="app.js"></script>
+</body>
+
+</html>
